@@ -1,0 +1,4 @@
+# Build output from 01-build-offline-bundle.sh
+k8s-*-offline/
+*.tar.gz
+SHA256SUMS
